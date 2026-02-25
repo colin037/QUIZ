@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container text-center mt-5">
+
+    <div class="card p-4 shadow-sm mx-auto" style="max-width: 420px;">
+
+        <h3 class="text-danger mb-3">Username Already Exists</h3>
+
+        <p class="mb-4">
+            The username you entered is already registered.
+            Please choose a different username.
+        </p>
+
+        <a href="/register" class="btn btn-primary w-100 mb-2">
+            Try Again
+        </a>
+
+        <a href="/login" class="btn btn-outline-secondary w-100">
+            Go to Login
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

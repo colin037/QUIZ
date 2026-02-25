@@ -1,0 +1,107 @@
+/* Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #89f7fe, #66a6ff);
+}
+/* Navbar */
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Card styling */
+.card {
+    border-radius: 12px;
+    border: none;
+}
+
+/* Page headings */
+h2, h3 {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+}
+
+/* Tables */
+.table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Forms */
+form {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Result score */
+.display-4 {
+    font-weight: bold;
+    color: #198754;
+}
+
+/* Center form vertically */
+.center-box {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* Soft card feel */
+form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Primary button */
+.btn-primary {
+    background-color: #2F80ED;
+    border-color: #2F80ED;
+}
+
+.btn-primary:hover {
+    background-color: #1c6ed5;
+    border-color: #1c6ed5;
+}
+
+/* Success button (if used anywhere) */
+.btn-success {
+    background-color: #56CCF2;
+    border-color: #56CCF2;
+}
+
+.btn-success:hover {
+    background-color: #3bb4dd;
+}
+
+form {
+    background: #F8FBFF;
+    border-radius: 14px;
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #D6E4F0;
+}
+
+.form-control:focus {
+    border-color: #56CCF2;
+    box-shadow: 0 0 0 0.15rem rgba(86, 204, 242, 0.25);
+}
+
+h3 {
+    color: #1F2D3D;
+}
+
+table th {
+    letter-spacing: 0.5px;
+}

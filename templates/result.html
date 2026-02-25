@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="text-center">
+
+    <h2 class="mb-4">Quiz Result</h2>
+
+    <div class="card p-4 shadow-sm">
+
+        <h4>Your Score</h4>
+        <h1 class="display-4">{{ score }} / {{ total }}</h1>
+
+        {% if score == total %}
+            <div class="alert alert-success mt-3">
+                Excellent! Perfect score 🎉
+            </div>
+        {% elif score >= total/2 %}
+            <div class="alert alert-info mt-3">
+                Good job! Keep improving 👍
+            </div>
+        {% else %}
+            <div class="alert alert-warning mt-3">
+                Keep practicing. You can do better 💪
+            </div>
+        {% endif %}
+
+    </div>
+
+    <a href="/dashboard" class="btn btn-primary mt-4">
+        Back to Dashboard
+    </a>
+
+</div>
+
+{% endblock %}
